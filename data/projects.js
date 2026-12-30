@@ -21,7 +21,7 @@ export const projects = [
   {
     title: "E-Commerce Platform — MERN",
     category: "fullstack",
-    tags: ["React", "Express", "MongoDB", "JWT", "Payments"],
+    tags: ["React", "Express", "MongoDB", "JWT"],
     image: "/images/ecommerse-store.png",
     gradient: "from-cyan-500/40 via-blue-500/25 to-violet-500/30",
     description:
@@ -144,37 +144,6 @@ export const projects = [
     featured: false,
     show: true,
   },
-
-  /* ───────────────── Ready-made Full Stack templates ─────────────────
-     Copy any template, fill in the details, then flip `show: true`. */
-
-  {
-    title: "Task Manager — MERN App",
-    category: "fullstack",
-    tags: ["React", "Express", "MongoDB", "JWT"],
-    image: null,
-    gradient: "from-cyan-500/40 via-blue-500/25 to-violet-500/30",
-    description:
-      "Full-stack task manager: JWT authentication, MongoDB models and a React dashboard. Replace this with your real project.",
-    live: "",
-    // code: "",
-    featured: false,
-    show: false,
-  },
-  {
-    title: "Realtime Chat — Socket.io",
-    category: "fullstack",
-    tags: ["Next.js", "Socket.io", "MongoDB"],
-    image: null,
-    gradient: "from-violet-500/40 via-fuchsia-500/25 to-cyan-500/30",
-    description:
-      "Real-time chat app with rooms and presence. Replace this with your real project.",
-    live: "",
-    // code: "",
-    featured: false,
-    show: false,
-  },
-];
 
 // Project filter tabs shown in the UI
 export const projectFilters = [
