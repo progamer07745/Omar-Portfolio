@@ -25,7 +25,7 @@ export const projects = [
     image: "/images/ecommerse-store.png",
     gradient: "from-cyan-500/40 via-blue-500/25 to-violet-500/30",
     description:
-      "A complete e-commerce platform: product catalog, shopping cart, secure checkout, order tracking and an admin dashboard. Replace this placeholder with your real project details.",
+      "A complete e-commerce platform: product catalog, shopping cart, secure checkout, order tracking and an admin dashboard.",
     live: "https://nexus-ecommerse-store.pages.dev",
     // code: "",
     featured: true,
@@ -39,7 +39,7 @@ export const projects = [
     image: "/images/mawkeb-alfursan.png",
     gradient: "from-cyan-500/40 via-blue-500/25 to-violet-500/30",
     description:
-      "Official web platform for Mawkeb Alfursan Contracting, showcasing elite construction services, structural engineering projects, and architectural finishing with a seamless user experience and administrative management system",
+      "Official web platform for Mawkeb Alfursan Contracting, showcasing elite construction services, structural engineering projects, and architectural finishing with a seamless user experience",
     live: "https://mawkeb-alfursan.pages.dev",
     // code: "",
     featured: true,
