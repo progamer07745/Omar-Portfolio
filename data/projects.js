@@ -25,7 +25,7 @@ export const projects = [
     image: "/images/ecommerse-store.png",
     gradient: "from-cyan-500/40 via-blue-500/25 to-violet-500/30",
     description:
-      "A complete e-commerce platform: product catalog, shopping cart, secure checkout, order tracking and an admin dashboard.",
+      "A complete e-commerce platform: product catalog, shopping cart, order tracking and an admin dashboard.",
     live: "https://nexus-ecommerse-store.pages.dev",
     // code: "",
     featured: true,
