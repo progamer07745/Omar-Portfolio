@@ -144,6 +144,7 @@ export const projects = [
     featured: false,
     show: true,
   },
+]
 
 // Project filter tabs shown in the UI
 export const projectFilters = [
